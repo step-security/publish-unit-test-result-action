@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "docker",
+  "upstream": {
+    "repository": "EnricoMi/publish-unit-test-result-action",
+    "synced_tag": "v2.24.0",
+    "synced_commit": "d0a4676d0e0b938bc201470d88276b7c74c712b3",
+    "archived": false
+  }
+}
