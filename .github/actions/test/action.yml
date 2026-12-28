@@ -104,7 +104,7 @@ runs:
         fi
 
         # install test dependencies, which we do not require to not build whl files
-        python -m pip install --force -r python/test/requirements.txt -c python/test/constraints.txt
+        python -m pip install --force -r python/test/requirements.txt
       shell: bash
 
     - name: Update expectation files

@@ -1,0 +1,47 @@
+name: Tests
+
+on:
+  push:
+    branches:
+      - 'main*'
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test-mac:
+    name: "Test macOS"
+    if: github.event.sender.login != 'dependabot[bot]'
+    uses: "./.github/workflows/test-os.yml"
+    with:
+      os: '["macos-15", "macos-26"]'
+      python-version: '["3.10", "3.11", "3.12", "3.13", "3.14", "3.15", "installed"]'
+      include: '[]'
+
+  test-lnx:
+    name: "Test Ubuntu"
+    uses: "./.github/workflows/test-os.yml"
+    with:
+      os: '["ubuntu-22.04", "ubuntu-22.04-arm", "ubuntu-24.04", "ubuntu-24.04-arm", "ubuntu-slim"]'
+      python-version: '["3.9", "3.10", "3.11", "3.12", "3.13", "3.14", "3.15", "installed"]'
+      include: >
+        [
+          {"os": "ubuntu-22.04", "python-version": "3.8"},
+          {"os": "ubuntu-26.04", "python-version": "3.13"},
+          {"os": "ubuntu-26.04", "python-version": "3.14"},
+          {"os": "ubuntu-26.04", "python-version": "3.15"},
+          {"os": "ubuntu-26.04-arm", "python-version": "3.13"},
+          {"os": "ubuntu-26.04-arm", "python-version": "3.14"},
+          {"os": "ubuntu-26.04-arm", "python-version": "3.15"},
+        ]
+
+  test-win:
+    name: "Test Windows"
+    if: github.event.sender.login != 'dependabot[bot]'
+    uses: "./.github/workflows/test-os.yml"
+    with:
+      os: '["windows-2022", "windows-2025"]'
+      python-version: '["3.8", "3.9", "3.10", "3.11", "3.12", "3.13", "3.14", "3.15", "installed"]'
+      include: '[]'
