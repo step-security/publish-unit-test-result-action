@@ -771,7 +771,6 @@ Disabling the pull request comment mode (`"off"`) for events other than `pull_re
 ## Create a badge from test results
 
 Here is an example how to use the [JSON](#json-result) output of this action to create a badge like this:
-[![Test Results](https://gist.githubusercontent.com/EnricoMi/612cb538c14731f1a8fefe504f519395/raw/badge.svg)](https://gist.githubusercontent.com/EnricoMi/612cb538c14731f1a8fefe504f519395/raw/badge.svg)
 
 <details>
 <summary>Example workflow YAML</summary>
