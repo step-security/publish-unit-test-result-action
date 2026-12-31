@@ -5,8 +5,8 @@
   "action_type": "docker",
   "upstream": {
     "repository": "EnricoMi/publish-unit-test-result-action",
-    "synced_tag": "v2.24.0",
-    "synced_commit": "d0a4676d0e0b938bc201470d88276b7c74c712b3",
+    "synced_tag": "v2.26.0",
+    "synced_commit": "da5b7be67623cd59bbbd1a0ce4f022050a55605f",
     "archived": false
   }
 }
