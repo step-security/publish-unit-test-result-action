@@ -135,3 +135,57 @@ reason = "urllib3 2.7.0 fix requires Py >= 3.10. Residual in requirements-3.7.tx
 [[IgnoredVulns]]
 id = "GHSA-mf9v-mfxr-j63j"
 reason = "urllib3 2.7.0 fix requires Py >= 3.10. Residual only in requirements-3.9.txt (2.6.3)."
+
+# --- pyjwt and urllib3: fixes that older Pythons cannot install ---
+
+[[IgnoredVulns]]
+id = "GHSA-2gx3-rcp4-g85q"
+reason = "pyjwt fix requires Python >= 3.9. Residual in requirements-3.7.txt (2.8.0), requirements-3.8.txt (2.9.0)."
+
+[[IgnoredVulns]]
+id = "GHSA-42vr-xj54-vc7v"
+reason = "pyjwt fix requires Python >= 3.9. Residual in requirements-3.7.txt (2.8.0), requirements-3.8.txt (2.9.0)."
+
+[[IgnoredVulns]]
+id = "GHSA-9v7f-9g4p-ffgj"
+reason = "pyjwt fix requires Python >= 3.9. Residual in requirements-3.7.txt (2.8.0), requirements-3.8.txt (2.9.0)."
+
+[[IgnoredVulns]]
+id = "GHSA-ffc3-869f-jxw9"
+reason = "pyjwt fix requires Python >= 3.9. Residual in requirements-3.7.txt (2.8.0), requirements-3.8.txt (2.9.0)."
+
+[[IgnoredVulns]]
+id = "GHSA-hxm8-2xgr-2p9m"
+reason = "pyjwt fix requires Python >= 3.9. Residual in requirements-3.7.txt (2.8.0), requirements-3.8.txt (2.9.0)."
+
+[[IgnoredVulns]]
+id = "GHSA-jwrc-g2q2-pq5p"
+reason = "pyjwt fix requires Python >= 3.9. Residual in requirements-3.7.txt (2.8.0), requirements-3.8.txt (2.9.0)."
+
+[[IgnoredVulns]]
+id = "GHSA-p4g4-x82p-q773"
+reason = "pyjwt fix requires Python >= 3.9. Residual in requirements-3.7.txt (2.8.0), requirements-3.8.txt (2.9.0)."
+
+[[IgnoredVulns]]
+id = "GHSA-pxh4-856f-4h89"
+reason = "pyjwt fix requires Python >= 3.9. Residual in requirements-3.7.txt (2.8.0), requirements-3.8.txt (2.9.0)."
+
+[[IgnoredVulns]]
+id = "GHSA-w6j9-cwv2-h6wq"
+reason = "pyjwt fix requires Python >= 3.9. Residual in requirements-3.8.txt (2.9.0)."
+
+[[IgnoredVulns]]
+id = "GHSA-x33g-cr3x-6449"
+reason = "pyjwt fix requires Python >= 3.9. Residual in requirements-3.7.txt (2.8.0), requirements-3.8.txt (2.9.0)."
+
+[[IgnoredVulns]]
+id = "GHSA-8988-9cw3-xx77"
+reason = "urllib3 fix (2.8.0) requires Python >= 3.10. Residual in requirements-3.7.txt (2.0.7), requirements-3.8.txt (2.2.3), requirements-3.9.txt (2.6.3)."
+
+[[IgnoredVulns]]
+id = "GHSA-gh4c-6fx4-qh6g"
+reason = "urllib3 fix (2.8.0) requires Python >= 3.10. Residual in requirements-3.9.txt (2.6.3)."
+
+[[IgnoredVulns]]
+id = "GHSA-vxq7-64xx-v4gw"
+reason = "urllib3 fix (2.8.0) requires Python >= 3.10. Residual in requirements-3.7.txt (2.0.7), requirements-3.8.txt (2.2.3), requirements-3.9.txt (2.6.3)."
