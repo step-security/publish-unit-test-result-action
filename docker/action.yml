@@ -163,7 +163,7 @@ inputs:
     required: false
   docker_tag:
     description: 'The docker tag to pull the pre-built action from.'
-    default: 'v2.24.0'
+    default: 'v2.26.0@sha256:f88973482f90ddf19d474cdd65edf1c2285199866f16725e2792365a8218490c'
     required: false
 
 outputs:
